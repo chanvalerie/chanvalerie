@@ -128,5 +128,3 @@ Further recruitment through Hinge is no longer recommended.
 The findings suggest that successful mate selection may require the examination of several unsuitable candidates before the identification of a suitable specimen. The researcher therefore concludes that one must, occasionally, kiss a few frogs before finding a prince.
 
 Following the successful identification of the Aeronautical Chef, the researcher intends to discontinue the present recruitment programme indefinitely.
-
-*Conclusion*: Kiss a few frogs to find your prince.
