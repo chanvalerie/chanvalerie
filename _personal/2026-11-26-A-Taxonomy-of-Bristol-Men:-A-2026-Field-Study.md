@@ -120,4 +120,4 @@ The findings suggest that successful mate selection may require the examination 
 
 Following the successful identification of the Aeronautical Chef, the researcher intends to discontinue the present recruitment programme indefinitely.
 
-Proposed next step: Keep the prince. Retire the frog-catching equipment.
+*Conclusion*: Kiss a few frogs to find your prince.
