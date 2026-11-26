@@ -18,6 +18,10 @@ Compared with the researcher's previous London study, the Bristol cohort demonst
 
 Following the conclusion of the previous London study, the researcher relocated her observational efforts to Bristol, a city with a substantial student population and a notably different dating demographic. Whereas the London dating environment was characterised by a high concentration of individuals employed in finance, consulting, and technology, Bristol appeared to offer a more intellectually and culturally diverse selection of candidates.
 
+
+Bristol presents an interesting dating environment, with a population seemingly concentrated in academia, the creative industries and people who enjoy telling you about their gap year in Southeast Asia. Following the London study, this investigation sought to establish whether a change in geographical setting would produce a corresponding change in the types of men encountered.
+
+
 The primary research question was therefore: Does the Bristol dating ecosystem offer a more promising selection of male phenotypes than its London counterpart?
 
 Secondary questions included whether intellectual compatibility predicts emotional availability, whether cultural sophistication translates into interpersonal chemistry, and whether physical resemblance to Jacob Elordi compensates for developmental immaturity.
@@ -82,7 +86,7 @@ Outcome: Two independent cases of geographical incompatibility. Both concluded a
 
 The subject was encountered through the university environment rather than Hinge, providing an independent recruitment pathway. Initial contact was established when he approached the researcher for advice regarding entry into antimicrobial resistance research, eventually leading to coffee and subsequent dates. The subject attracted considerable attention due to his resemblance to Australian actor Jacob Elordi and his status as a fan favourite in the viral Jacob Elordi lookalike competition.
 
-Initial assessment revealed several desirable characteristics, including five years of conservation work across Southeast Asia, shared political views, and an interest in international travel. However, despite being relatively similar in age to the researcher, the subject had only recently commenced his first year of university. His continued association with the fresher population appeared to exert an observable influence on his social behaviour and general maturity. The case highlights the distinction between accumulated life experience and social development. Five years spent working internationally did not appear to confer immunity against the behavioural influences of first-year university culture.
+Initial assessment revealed several desirable characteristics, including five years of conservation work across Southeast Asia and shared political views. However, despite being relatively similar in age to the researcher, the subject had only recently commenced his first year of university. His continued association with the fresher population appeared to exert an observable influence on his social behaviour and general maturity. The case highlights the distinction between accumulated life experience and social development. Five years spent working internationally did not appear to confer immunity against the behavioural influences of first-year university culture.
 
 Outcome: Initially promising phenotype with substantial maturity-related limitations.
 
