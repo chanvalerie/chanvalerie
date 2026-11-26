@@ -1,3 +1,9 @@
+---
+layout: post
+title: "A Taxonomy of Bristol Men: A 2026 Field Study.md"
+date: 2026-11-26
+---
+
 # A Taxonomy of Bristol Men: A 2026 Field Study
 
 ### Abstract
