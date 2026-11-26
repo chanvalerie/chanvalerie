@@ -24,7 +24,7 @@ The primary research question was therefore: Does the Bristol dating ecosystem o
 
 #### 2.1 Study population
 
-Male participants were recruited from August 2025 to November 2026 through Hinge, university networks, and social encounters. Participants were not selected according to a predefined sampling framework, owing to the practical difficulties of implementing randomised recruitment within the Bristol dating population.
+Male participants were recruited from August 2025 to November 2026 through Hinge and university networks. Participants were not selected according to a predefined sampling framework, owing to the practical difficulties of implementing randomised recruitment within the Bristol dating population.
 
 #### 2.2 Data collection
 
